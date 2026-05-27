@@ -11,4 +11,4 @@ def test_loinCheck(browserInstances):
     loginPage = LoginPage(driver)
     loginPage.login(username, password)
     errorMsg = loginPage.loginErrorCheck()
-    assert "Incorrect" in errorMsg, "Login Validation Failed"
+    assert "Incorrectt" in errorMsg, "Login Validation Failed"
