@@ -1,1 +1,4 @@
+pytest
+
+
 # allure generate reports/allure-results -o reports/allure-report --clean
