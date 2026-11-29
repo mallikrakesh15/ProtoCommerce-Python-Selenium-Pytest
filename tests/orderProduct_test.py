@@ -10,7 +10,8 @@ countryName = "India"
 fileReader = FileReader()
 loin_test_data = fileReader.json_fileReader()
 
-@pytest.mark.order(1)
+@pytest.mark.regression
+@pytest.mark.smoke
 @pytest.mark.parametrize("login_data",loin_test_data)
 def test_orderProduct(browserInstances,login_data):
     driver = browserInstances

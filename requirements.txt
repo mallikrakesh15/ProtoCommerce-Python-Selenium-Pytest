@@ -1,4 +1,13 @@
+selenium
+webdriver-manager
 pytest
+pytest-html
+allure-pytest
+pytest-xdist
+pytest-rerunfailures
 
 
+# python clean_reports.py
+# pytest tests
 # allure generate reports/allure-results -o reports/allure-report --clean
+# allure open reports/allure-report
